@@ -6,14 +6,13 @@
 // Contains the name of every Lucide icon. No SVG/asset data is bundled — these
 // strings are resolved to `.vec` assets app-side by `dart run supabase_ui:build_icons`.
 
-/// Strongly-typed names for every Lucide icon (2104 total).
+/// Strongly-typed names for every Lucide icon (2169 total).
 abstract final class SupabaseIcons {
   const SupabaseIcons._();
 
   static const String aArrowDown = 'a-arrow-down';
   static const String aArrowUp = 'a-arrow-up';
   static const String aLargeSmall = 'a-large-small';
-  static const String accessibility = 'accessibility';
   static const String activity = 'activity';
   static const String ad = 'ad';
   static const String airVent = 'air-vent';
@@ -57,7 +56,12 @@ abstract final class SupabaseIcons {
   static const String aperture = 'aperture';
   static const String appWindow = 'app-window';
   static const String appWindowMac = 'app-window-mac';
+  static const String appWindowMacMinus = 'app-window-mac-minus';
+  static const String appWindowMacPlus = 'app-window-mac-plus';
+  static const String appWindowMacX = 'app-window-mac-x';
+  static const String appWindowMinus = 'app-window-minus';
   static const String appWindowPlus = 'app-window-plus';
+  static const String appWindowX = 'app-window-x';
   static const String apple = 'apple';
   static const String archive = 'archive';
   static const String archiveArrowDown = 'archive-arrow-down';
@@ -152,6 +156,7 @@ abstract final class SupabaseIcons {
   static const String badgeTurkishLira = 'badge-turkish-lira';
   static const String badgeX = 'badge-x';
   static const String baggageClaim = 'baggage-claim';
+  static const String balcony = 'balcony';
   static const String ballWave = 'ball-wave';
   static const String balloon = 'balloon';
   static const String ban = 'ban';
@@ -165,7 +170,9 @@ abstract final class SupabaseIcons {
   static const String banknoteX = 'banknote-x';
   static const String barcode = 'barcode';
   static const String barrel = 'barrel';
+  static const String baseball = 'baseball';
   static const String baseline = 'baseline';
+  static const String basketball = 'basketball';
   static const String bath = 'bath';
   static const String battery = 'battery';
   static const String batteryCharging = 'battery-charging';
@@ -174,6 +181,7 @@ abstract final class SupabaseIcons {
   static const String batteryLow = 'battery-low';
   static const String batteryMedium = 'battery-medium';
   static const String batteryPlus = 'battery-plus';
+  static const String beachBall = 'beach-ball';
   static const String beaker = 'beaker';
   static const String bean = 'bean';
   static const String beanOff = 'bean-off';
@@ -198,7 +206,6 @@ abstract final class SupabaseIcons {
   static const String betweenVerticalEnd = 'between-vertical-end';
   static const String betweenVerticalStart = 'between-vertical-start';
   static const String bicepsFlexed = 'biceps-flexed';
-  static const String bike = 'bike';
   static const String binary = 'binary';
   static const String binoculars = 'binoculars';
   static const String biohazard = 'biohazard';
@@ -259,11 +266,15 @@ abstract final class SupabaseIcons {
   static const String botX = 'bot-x';
   static const String bottleWine = 'bottle-wine';
   static const String bowArrow = 'bow-arrow';
+  static const String bowlChopsticks = 'bowl-chopsticks';
+  static const String bowling = 'bowling';
   static const String box = 'box';
   static const String boxDashed = 'box-dashed';
   static const String boxes = 'boxes';
   static const String boxesLinked = 'boxes-linked';
+  static const String boxingGlove = 'boxing-glove';
   static const String braces = 'braces';
+  static const String bracesSigma = 'braces-sigma';
   static const String brackets = 'brackets';
   static const String brain = 'brain';
   static const String brainCircuit = 'brain-circuit';
@@ -409,6 +420,7 @@ abstract final class SupabaseIcons {
   static const String chevronUp = 'chevron-up';
   static const String chevronsDown = 'chevrons-down';
   static const String chevronsDownUp = 'chevrons-down-up';
+  static const String chevronsDownUpOffset = 'chevrons-down-up-offset';
   static const String chevronsFromAxisDashedHorizontal = 'chevrons-from-axis-dashed-horizontal';
   static const String chevronsFromAxisDashedVertical = 'chevrons-from-axis-dashed-vertical';
   static const String chevronsFromAxisHorizontal = 'chevrons-from-axis-horizontal';
@@ -418,6 +430,7 @@ abstract final class SupabaseIcons {
   static const String chevronsLeftRightEllipsis = 'chevrons-left-right-ellipsis';
   static const String chevronsRight = 'chevrons-right';
   static const String chevronsRightLeft = 'chevrons-right-left';
+  static const String chevronsRightLeftOffset = 'chevrons-right-left-offset';
   static const String chevronsToAxisDashedHorizontal = 'chevrons-to-axis-dashed-horizontal';
   static const String chevronsToAxisDashedVertical = 'chevrons-to-axis-dashed-vertical';
   static const String chevronsToAxisHorizontal = 'chevrons-to-axis-horizontal';
@@ -491,6 +504,7 @@ abstract final class SupabaseIcons {
   static const String circleLetterX = 'circle-letter-x';
   static const String circleLetterY = 'circle-letter-y';
   static const String circleLetterZ = 'circle-letter-z';
+  static const String circleList = 'circle-list';
   static const String circleMinus = 'circle-minus';
   static const String circleOff = 'circle-off';
   static const String circlePause = 'circle-pause';
@@ -580,6 +594,8 @@ abstract final class SupabaseIcons {
   static const String cog = 'cog';
   static const String coins = 'coins';
   static const String columns2 = 'columns-2';
+  static const String columns2PlusLeft = 'columns-2-plus-left';
+  static const String columns2PlusRight = 'columns-2-plus-right';
   static const String columns3 = 'columns-3';
   static const String columns3Cog = 'columns-3-cog';
   static const String columns4 = 'columns-4';
@@ -667,6 +683,7 @@ abstract final class SupabaseIcons {
   static const String disc2 = 'disc-2';
   static const String disc3 = 'disc-3';
   static const String discAlbum = 'disc-album';
+  static const String displayPort = 'display-port';
   static const String divide = 'divide';
   static const String dna = 'dna';
   static const String dnaOff = 'dna-off';
@@ -707,6 +724,7 @@ abstract final class SupabaseIcons {
   static const String eighthNote = 'eighth-note';
   static const String eighthNotes = 'eighth-notes';
   static const String eject = 'eject';
+  static const String elevator = 'elevator';
   static const String ellipse = 'ellipse';
   static const String ellipsis = 'ellipsis';
   static const String ellipsisVertical = 'ellipsis-vertical';
@@ -789,6 +807,7 @@ abstract final class SupabaseIcons {
   static const String fileSymlink = 'file-symlink';
   static const String fileTerminal = 'file-terminal';
   static const String fileText = 'file-text';
+  static const String fileTextSparkles = 'file-text-sparkles';
   static const String fileType = 'file-type';
   static const String fileTypeCorner = 'file-type-corner';
   static const String fileUp = 'file-up';
@@ -856,6 +875,8 @@ abstract final class SupabaseIcons {
   static const String folderUsers = 'folder-users';
   static const String folderX = 'folder-x';
   static const String folders = 'folders';
+  static const String football = 'football';
+  static const String footballHelmet = 'football-helmet';
   static const String footprints = 'footprints';
   static const String forklift = 'forklift';
   static const String form = 'form';
@@ -907,12 +928,14 @@ abstract final class SupabaseIcons {
   static const String globe = 'globe';
   static const String globeBan = 'globe-ban';
   static const String globeCheck = 'globe-check';
+  static const String globeClock = 'globe-clock';
   static const String globeCode = 'globe-code';
   static const String globeLock = 'globe-lock';
   static const String globeOff = 'globe-off';
   static const String globePlus = 'globe-plus';
   static const String globeX = 'globe-x';
   static const String goal = 'goal';
+  static const String golfBall = 'golf-ball';
   static const String gpu = 'gpu';
   static const String graduationCap = 'graduation-cap';
   static const String grape = 'grape';
@@ -1001,6 +1024,7 @@ abstract final class SupabaseIcons {
   static const String houses = 'houses';
   static const String iceCreamBowl = 'ice-cream-bowl';
   static const String iceCreamCone = 'ice-cream-cone';
+  static const String iceSkate = 'ice-skate';
   static const String idCard = 'id-card';
   static const String idCardLanyard = 'id-card-lanyard';
   static const String image = 'image';
@@ -1009,6 +1033,7 @@ abstract final class SupabaseIcons {
   static const String imageOff = 'image-off';
   static const String imagePlay = 'image-play';
   static const String imagePlus = 'image-plus';
+  static const String imageSparkles = 'image-sparkles';
   static const String imageUp = 'image-up';
   static const String imageUpscale = 'image-upscale';
   static const String images = 'images';
@@ -1118,8 +1143,12 @@ abstract final class SupabaseIcons {
   static const String lineSquiggle = 'line-squiggle';
   static const String lineStyle = 'line-style';
   static const String link = 'link';
-  static const String link2 = 'link-2';
-  static const String link2Off = 'link-2-off';
+  static const String linkBroken = 'link-broken';
+  static const String linkHorizontal = 'link-horizontal';
+  static const String linkHorizontalBroken = 'link-horizontal-broken';
+  static const String linkHorizontalOff = 'link-horizontal-off';
+  static const String linkInterlocked = 'link-interlocked';
+  static const String linkOff = 'link-off';
   static const String list = 'list';
   static const String listCheck = 'list-check';
   static const String listChecks = 'list-checks';
@@ -1144,6 +1173,7 @@ abstract final class SupabaseIcons {
   static const String listTree = 'list-tree';
   static const String listVideo = 'list-video';
   static const String listX = 'list-x';
+  static const String listXCorner = 'list-x-corner';
   static const String loader = 'loader';
   static const String loaderCircle = 'loader-circle';
   static const String loaderPinwheel = 'loader-pinwheel';
@@ -1172,6 +1202,7 @@ abstract final class SupabaseIcons {
   static const String mailPlus = 'mail-plus';
   static const String mailQuestionMark = 'mail-question-mark';
   static const String mailSearch = 'mail-search';
+  static const String mailSend = 'mail-send';
   static const String mailX = 'mail-x';
   static const String mailbox = 'mailbox';
   static const String mails = 'mails';
@@ -1404,7 +1435,20 @@ abstract final class SupabaseIcons {
   static const String pentagon = 'pentagon';
   static const String percent = 'percent';
   static const String perfumeBottle = 'perfume-bottle';
-  static const String personStanding = 'person-standing';
+  static const String person = 'person';
+  static const String personArmsSpread = 'person-arms-spread';
+  static const String personCycling = 'person-cycling';
+  static const String personEllipse = 'person-ellipse';
+  static const String personHeight = 'person-height';
+  static const String personRunning = 'person-running';
+  static const String personSitting = 'person-sitting';
+  static const String personSwimming = 'person-swimming';
+  static const String personWalking = 'person-walking';
+  static const String personWalkingCane = 'person-walking-cane';
+  static const String personWalkingStick = 'person-walking-stick';
+  static const String personWheelchair = 'person-wheelchair';
+  static const String personWheelchairMobility = 'person-wheelchair-mobility';
+  static const String personsHoldingHands = 'persons-holding-hands';
   static const String phi = 'phi';
   static const String philippinePeso = 'philippine-peso';
   static const String phone = 'phone';
@@ -1432,6 +1476,7 @@ abstract final class SupabaseIcons {
   static const String pizza = 'pizza';
   static const String plane = 'plane';
   static const String planeLanding = 'plane-landing';
+  static const String planeOff = 'plane-off';
   static const String planeTakeoff = 'plane-takeoff';
   static const String plantPot = 'plant-pot';
   static const String play = 'play';
@@ -1490,7 +1535,8 @@ abstract final class SupabaseIcons {
   static const String rectangleEllipsis = 'rectangle-ellipsis';
   static const String rectangleGoggles = 'rectangle-goggles';
   static const String rectangleHorizontal = 'rectangle-horizontal';
-  static const String rectangleLandscapePlay = 'rectangle-landscape-play';
+  static const String rectangleHorizontalPlay = 'rectangle-horizontal-play';
+  static const String rectangleHorizontalPlus = 'rectangle-horizontal-plus';
   static const String rectangleVertical = 'rectangle-vertical';
   static const String recycle = 'recycle';
   static const String redo = 'redo';
@@ -1534,6 +1580,8 @@ abstract final class SupabaseIcons {
   static const String routeOff = 'route-off';
   static const String router = 'router';
   static const String rows2 = 'rows-2';
+  static const String rows2PlusBottom = 'rows-2-plus-bottom';
+  static const String rows2PlusTop = 'rows-2-plus-top';
   static const String rows3 = 'rows-3';
   static const String rows4 = 'rows-4';
   static const String rss = 'rss';
@@ -1575,6 +1623,7 @@ abstract final class SupabaseIcons {
   static const String screenShare = 'screen-share';
   static const String screenShareOff = 'screen-share-off';
   static const String screw = 'screw';
+  static const String screwdriver = 'screwdriver';
   static const String scroll = 'scroll';
   static const String scrollText = 'scroll-text';
   static const String search = 'search';
@@ -1637,6 +1686,7 @@ abstract final class SupabaseIcons {
   static const String shrink = 'shrink';
   static const String shrub = 'shrub';
   static const String shuffle = 'shuffle';
+  static const String shuttlecock = 'shuttlecock';
   static const String sigma = 'sigma';
   static const String signal = 'signal';
   static const String signalHigh = 'signal-high';
@@ -1774,6 +1824,7 @@ abstract final class SupabaseIcons {
   static const String squareLetterY = 'square-letter-y';
   static const String squareLetterZ = 'square-letter-z';
   static const String squareLibrary = 'square-library';
+  static const String squareList = 'square-list';
   static const String squareMenu = 'square-menu';
   static const String squareMinus = 'square-minus';
   static const String squareMousePointer = 'square-mouse-pointer';
@@ -1808,6 +1859,15 @@ abstract final class SupabaseIcons {
   static const String squareStop = 'square-stop';
   static const String squareTerminal = 'square-terminal';
   static const String squareText = 'square-text';
+  static const String squareTextAlignBottomCenter = 'square-text-align-bottom-center';
+  static const String squareTextAlignBottomLeft = 'square-text-align-bottom-left';
+  static const String squareTextAlignBottomRight = 'square-text-align-bottom-right';
+  static const String squareTextAlignMiddleCenter = 'square-text-align-middle-center';
+  static const String squareTextAlignMiddleLeft = 'square-text-align-middle-left';
+  static const String squareTextAlignMiddleRight = 'square-text-align-middle-right';
+  static const String squareTextAlignTopCenter = 'square-text-align-top-center';
+  static const String squareTextAlignTopLeft = 'square-text-align-top-left';
+  static const String squareTextAlignTopRight = 'square-text-align-top-right';
   static const String squareUser = 'square-user';
   static const String squareUserRound = 'square-user-round';
   static const String squareX = 'square-x';
@@ -1818,6 +1878,8 @@ abstract final class SupabaseIcons {
   static const String squircle = 'squircle';
   static const String squircleDashed = 'squircle-dashed';
   static const String squirrel = 'squirrel';
+  static const String stairsArrowDownLeft = 'stairs-arrow-down-left';
+  static const String stairsArrowUpRight = 'stairs-arrow-up-right';
   static const String stamp = 'stamp';
   static const String star = 'star';
   static const String starCheck = 'star-check';
@@ -1826,6 +1888,7 @@ abstract final class SupabaseIcons {
   static const String starOff = 'star-off';
   static const String starPlus = 'star-plus';
   static const String starX = 'star-x';
+  static const String steeringWheel = 'steering-wheel';
   static const String stepBack = 'step-back';
   static const String stepForward = 'step-forward';
   static const String stethoscope = 'stethoscope';
@@ -1873,6 +1936,7 @@ abstract final class SupabaseIcons {
   static const String tableOfContents = 'table-of-contents';
   static const String tableProperties = 'table-properties';
   static const String tableRowsSplit = 'table-rows-split';
+  static const String tableTennis = 'table-tennis';
   static const String tablet = 'tablet';
   static const String tabletSmartphone = 'tablet-smartphone';
   static const String tablets = 'tablets';
@@ -1888,6 +1952,7 @@ abstract final class SupabaseIcons {
   static const String tangent = 'tangent';
   static const String target = 'target';
   static const String telescope = 'telescope';
+  static const String tennisBall = 'tennis-ball';
   static const String tent = 'tent';
   static const String tentTree = 'tent-tree';
   static const String terminal = 'terminal';
@@ -1948,10 +2013,12 @@ abstract final class SupabaseIcons {
   static const String trailer = 'trailer';
   static const String trainFront = 'train-front';
   static const String trainFrontTunnel = 'train-front-tunnel';
+  static const String trainHighSpeed = 'train-high-speed';
   static const String trainTrack = 'train-track';
   static const String tramFront = 'tram-front';
   static const String transgender = 'transgender';
   static const String trash = 'trash';
+  static const String trashLeaf = 'trash-leaf';
   static const String trashOff = 'trash-off';
   static const String treeDeciduous = 'tree-deciduous';
   static const String treePalm = 'tree-palm';
@@ -1984,8 +2051,6 @@ abstract final class SupabaseIcons {
   static const String undoDot = 'undo-dot';
   static const String ungroup = 'ungroup';
   static const String university = 'university';
-  static const String unlink = 'unlink';
-  static const String unlink2 = 'unlink-2';
   static const String unplug = 'unplug';
   static const String upload = 'upload';
   static const String usb = 'usb';
