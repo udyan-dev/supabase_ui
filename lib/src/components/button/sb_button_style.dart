@@ -148,7 +148,9 @@ SbButtonVisual resolveButtonVisual({
             ? colors.surfaceActive
             : (hovered ? colors.surfaceHover : null),
         foreground: colors.textPrimary,
-        borderColor: colors.borderStrong,
+        // From the text colour, so the edge reads on any surface: dark on
+        // light themes, light on dark ones.
+        borderColor: colors.textPrimary.withValues(alpha: 0.45),
       );
     case SbButtonVariant.ghost:
       return SbButtonVisual(
