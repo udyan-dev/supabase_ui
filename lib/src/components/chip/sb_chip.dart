@@ -55,12 +55,17 @@ class SbChip extends StatelessWidget {
                 SizedBox(width: 14, height: 14, child: leading),
                 const SizedBox(width: SbSpacing.s4),
               ],
-              SbText(
-                label,
-                variant: SbTextVariant.caption,
-                role: selected
-                    ? SbColorRole.onPrimary
-                    : SbColorRole.textSecondary,
+              // Long labels end in an ellipsis instead of overflowing.
+              Flexible(
+                child: SbText(
+                  label,
+                  variant: SbTextVariant.caption,
+                  role: selected
+                      ? SbColorRole.onPrimary
+                      : SbColorRole.textSecondary,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
               if (onDeleted != null) ...<Widget>[
                 const SizedBox(width: SbSpacing.s4),
